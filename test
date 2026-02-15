@@ -1,0 +1,6 @@
+remote add origin https://github.com/YathumOore/YathumOore.it
+
+git config --global user.name  "yathumoore"
+git config --global user.email "yathumoore@proton.me"
+
+ 
