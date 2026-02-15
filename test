@@ -15,6 +15,22 @@ git push -u origin main
 
 if there is a permission issue remove the user from the windows credentiasl manager and try again.
 
-branchign 
+++++ creating branch  
+git switch -c feature/requirements-gathering 
+git add . 
+git status 
+git commit -m " test update 1"
+git push -u origin feature/requirements-gathering
 
-git switch -c feature/requirements-gathering    
+++++Merging branch 
+
+git switch main
+git status 
+git merge  feature/requirements-gathering
+git push -u origin main 
+
+
+
+ 
+
+
